@@ -1,0 +1,75 @@
+{
+  "thresholds": {
+    "state": {
+      "relative": 3e-07,
+      "absolute": 3e-09
+    },
+    "dual": {
+      "relative": 3e-06,
+      "absolute": 3e-08
+    },
+    "objective": {
+      "relative": 3e-07,
+      "absolute": 3e-09
+    },
+    "vjp": {
+      "relative": 4e-05,
+      "absolute": 4e-07
+    },
+    "hvp": {
+      "relative": 0.0001,
+      "absolute": 3e-06
+    },
+    "curvature": {
+      "relative": 3e-06,
+      "absolute": 3e-07
+    },
+    "eigenvalue": {
+      "relative": 4e-05,
+      "absolute": 4e-07
+    }
+  },
+  "reference_against_independent_oracle": {
+    "state": {
+      "max_ratio": 1.3561436463267978e-06,
+      "max_abs_error": 3.1941116418465754e-13,
+      "count": 1936
+    },
+    "dual": {
+      "max_ratio": 7.823076724589904e-06,
+      "max_abs_error": 2.372465695036838e-13,
+      "count": 144
+    },
+    "objective": {
+      "max_ratio": 8.478718212015069e-07,
+      "max_abs_error": 2.5757174171303632e-14,
+      "count": 20
+    },
+    "vjp": {
+      "max_ratio": 0.00038911315289307625,
+      "max_abs_error": 3.703409176547545e-10,
+      "count": 40
+    },
+    "hvp": {
+      "max_ratio": 0.0053023893878895246,
+      "max_abs_error": 2.2199071747497356e-08,
+      "count": 288
+    },
+    "curvature": {
+      "max_ratio": 0.0,
+      "max_abs_error": 0.0,
+      "count": 1046
+    },
+    "eigenvalue": {
+      "max_ratio": 1.2724018055443602e-10,
+      "max_abs_error": 1.2212453270876722e-15,
+      "count": 20
+    }
+  },
+  "max_kkt_residual": 2.6398848385067453e-13,
+  "second_order_steps": [
+    0.0002,
+    0.0001
+  ],
+  "notes": "All six seeded hidden cases (generate_hidden_v3.py). HVP truth uses the independent dense scalar oracle and Richardson mixed differences at the listed steps."
+}

@@ -1,0 +1,92 @@
+[
+ {
+  "n": [
+   30,
+   24,
+   36
+  ],
+  "active": 32,
+  "entries": 144,
+  "full_cells": 1,
+  "naive_mismatch": 13,
+  "gap": 0.002329231278375851,
+  "case": "case1",
+  "seed": 23114,
+  "min_mismatch": 13
+ },
+ {
+  "n": [
+   40,
+   52,
+   40
+  ],
+  "active": 39,
+  "entries": 160,
+  "full_cells": 1,
+  "naive_mismatch": 13,
+  "gap": 0.001938855314217336,
+  "case": "case2",
+  "seed": 23206,
+  "min_mismatch": 13
+ },
+ {
+  "n": [
+   26,
+   38,
+   44
+  ],
+  "active": 42,
+  "entries": 176,
+  "full_cells": 1,
+  "naive_mismatch": 13,
+  "gap": 0.0018721277645629697,
+  "case": "case3",
+  "seed": 23324,
+  "min_mismatch": 13
+ },
+ {
+  "n": [
+   48,
+   34,
+   40
+  ],
+  "active": 39,
+  "entries": 160,
+  "full_cells": 3,
+  "naive_mismatch": 13,
+  "gap": 0.0018652044140395896,
+  "case": "case4",
+  "seed": 23394,
+  "min_mismatch": 13
+ },
+ {
+  "n": [
+   36,
+   46,
+   52
+  ],
+  "active": 42,
+  "entries": 208,
+  "full_cells": 1,
+  "naive_mismatch": 14,
+  "gap": 0.0018440878056091847,
+  "case": "case5",
+  "seed": 23497,
+  "min_mismatch": 13
+ },
+ {
+  "n": [
+   56,
+   30,
+   48
+  ],
+  "active": 46,
+  "entries": 192,
+  "full_cells": 1,
+  "naive_mismatch": 15,
+  "gap": 0.0020582633663771555,
+  "case": "case6",
+  "seed": 23599,
+  "min_mismatch": 13
+ }
+]
